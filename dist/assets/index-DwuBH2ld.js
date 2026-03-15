@@ -38,7 +38,7 @@
       <h2>Northshore Academy</h2>
 
       <p>
-        Utforska moderna techkurser inom JavaScript, TypeScript och Web API i Hani-versionen av plattformen.
+        Utforska moderna techkurser inom JavaScript, TypeScript och Web API.
       </p>
 
       <div class="hero-buttons">

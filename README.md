@@ -1,4 +1,4 @@
-# Northshore Academy – Hani-version
+# Northshore Academy 
 
 Detta projekt är en **Single Page Application (SPA)** byggd med **Vanilla JavaScript och ES6-moduler**.
 Applikationen använder **JSON Server som REST API** och innehåller även en **TypeScript-modul testad med TDD**.
@@ -87,7 +87,7 @@ Projektet använder:
 src/                frontend kod
 src/pages/          SPA-sidor
 src/api/            REST-anrop (DRY)
-src/ts/             TypeScript-moduler (VG)
+src/ts/             TypeScript-moduler 
 tests/              Vitest tester (TDD)
 public/img/         kursbilder
 css/                styling
@@ -117,7 +117,3 @@ JSON Server innehåller:
 * TypeScript-modul
 * Test Driven Development (Vitest)
 
-
-## Version
-
-Detta är den omdöpta och omstylade versionen: **Hani**.

@@ -1,7 +1,7 @@
 {
   "name": "northshore-academy-hani",
   "version": "1.0.0",
-  "description": "Hani version of the SPA built with Vanilla JavaScript, TypeScript, Vite and JSON Server for Northshore Academy.",
+  "description": "uilt with Vanilla JavaScript, TypeScript, Vite and JSON Server for Northshore Academy.",
   "type": "module",
   "scripts": {
     "dev": "vite",
