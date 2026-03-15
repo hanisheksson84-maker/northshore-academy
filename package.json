@@ -1,0 +1,30 @@
+{
+  "name": "northshore-academy-hani",
+  "version": "1.0.0",
+  "description": "Hani version of the SPA built with Vanilla JavaScript, TypeScript, Vite and JSON Server for Northshore Academy.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "dev:api": "json-server --watch db.json --port 3000",
+    "test": "vitest",
+    "test:run": "vitest run"
+  },
+  "keywords": [
+    "javascript",
+    "vite",
+    "json-server",
+    "spa",
+    "typescript",
+    "vitest"
+  ],
+  "author": "Hani",
+  "license": "MIT",
+  "devDependencies": {
+    "json-server": "^1.0.0-beta.12",
+    "typescript": "^5.9.3",
+    "vite": "^5.4.0",
+    "vitest": "^4.0.18"
+  }
+}

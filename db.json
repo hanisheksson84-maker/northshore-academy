@@ -1,0 +1,67 @@
+{
+  "courses": [
+    {
+      "id": "1",
+      "title": "JavaScript Grund",
+      "courseNumber": "JS101",
+      "days": 5,
+      "type": [
+        "classroom",
+        "remote"
+      ],
+      "image": "/img/js.jpg",
+      "startDate": "2026-04-10",
+      "price": 12000,
+      "popular": true
+    },
+    {
+      "id": "2",
+      "title": "TypeScript för nybörjare",
+      "courseNumber": "TS201",
+      "days": 3,
+      "type": [
+        "remote"
+      ],
+      "image": "/img/ts.jpg",
+      "startDate": "2026-05-05",
+      "price": 8900,
+      "popular": true
+    },
+    {
+      "id": "3",
+      "title": "Webb API med Node",
+      "courseNumber": "API301",
+      "days": 4,
+      "type": [
+        "classroom"
+      ],
+      "image": "/img/api.jpg",
+      "startDate": "2026-06-01",
+      "price": 10900,
+      "popular": false
+    },
+    {
+      "id": "ed54",
+      "title": "Java",
+      "courseNumber": "JS101",
+      "days": 2,
+      "price": 100,
+      "type": [
+        "classroom",
+        "remote"
+      ],
+      "image": "/img/js.jpg",
+      "startDate": "2026-06-15",
+      "popular": false
+    }
+  ],
+  "users": [
+    {
+      "id": "dff3",
+      "email": "hani@example.com",
+      "password": "Hani2026"
+    }
+  ],
+  "bookings": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}

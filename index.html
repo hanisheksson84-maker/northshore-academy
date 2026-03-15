@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Northshore Academy</title>
+
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+
+      <h1 class="logo">
+        <a href="#/courses">Northshore Academy</a>
+      </h1>
+
+      <!-- Fallback navigation om JS inte laddas -->
+      <nav class="nav" aria-label="Huvudmeny">
+        <a href="#/courses">Kurser</a>
+        <a href="#/popular">Populärt</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="app"></div>
+  </main>
+
+  <!-- JS router + SPA -->
+  <script type="module" src="/src/main.js"></script>
+
+</body>
+</html>
